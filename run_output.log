@@ -1,0 +1,1878 @@
+﻿python : 2026-03-15 14:06:28,909 | INFO | Loading data from 
+C:\Users\sfrey\Downloads\Churn\Telco_churn\data\data.csv
+In Zeile:1 Zeichen:1
++ python "c:\Users\sfrey\Downloads\Churn\Telco_churn\analysis.py" 2>&1  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-03-15 14:0...n\data\data.csv 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-03-15 14:06:28,932 | INFO | Filled 0 missing TotalCharges with median 
+1397.47
+2026-03-15 14:06:28,937 | INFO | Numeric features (4): ['SeniorCitizen', 
+'tenure', 'MonthlyCharges', 'TotalCharges']
+2026-03-15 14:06:28,937 | INFO | Categorical features (15): ['gender', 
+'Partner', 'Dependents', 'PhoneService', 'MultipleLines', 'InternetService', 
+'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', 'TechSupport', 
+'StreamingTV', 'StreamingMovies', 'Contract', 'PaperlessBilling', 
+'PaymentMethod']
+2026-03-15 14:06:28,945 | INFO | Running hyperparameter tuning (GridSearchCV)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:32] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:33] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:34] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:35] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:36] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:37] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:37] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:37] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:37] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:38] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:39] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:39] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:39] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:39] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:39] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:40] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:41] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:42] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:43] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:44] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:45] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:46] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:46] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:46] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:46] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:46] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:47] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:48] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:49] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+2026-03-15 14:06:50,531 | INFO | Validation classification report:
+              precision    recall  f1-score   support
+
+          No       0.83      0.93      0.87      1035
+         Yes       0.69      0.46      0.55       374
+
+    accuracy                           0.80      1409
+   macro avg       0.76      0.69      0.71      1409
+weighted avg       0.79      0.80      0.79      1409
+
+2026-03-15 14:06:51,054 | INFO | Test classification report:
+              precision    recall  f1-score   support
+
+          No       0.83      0.92      0.87      1035
+         Yes       0.68      0.47      0.55       374
+
+    accuracy                           0.80      1409
+   macro avg       0.75      0.69      0.71      1409
+weighted avg       0.79      0.80      0.79      1409
+
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:51] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:51] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:51] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:51] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+C:\Users\sfrey\AppData\Local\Programs\Python\Python310\lib\site-packages\xgboos
+t\training.py:200: UserWarning: [14:06:51] WARNING: 
+C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:782: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+2026-03-15 14:06:54,065 | INFO | Saved trained model to 
+C:\Users\sfrey\Downloads\Churn\Telco_churn\outputs\model.pkl
+Fitting 5 folds for each of 54 candidates, totalling 270 fits
